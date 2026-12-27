@@ -91,7 +91,7 @@ git clone https://github.com/Sydney-Informatics-Hub/LLM-LCT-sequencing.git
 cd LLM-LCT-sequencing
 ```
 
-To install dependencies, ensure you have Python 3.10 and pip installed, then run the following command:
+To install dependencies, ensure you have Python 3.11 (3.11.5 or later) or 3.12 and pip installed, then run the following command:
 
 ```shell
 pip install -r requirements.txt
